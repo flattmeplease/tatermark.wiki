@@ -1,1 +1,1 @@
-# 2025 include-digital.
+## 2025 include-digital. Разработка. GNU.
